@@ -1,0 +1,34 @@
+{
+  "name": "file-preview-mfe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:watch": "vite build --watch",
+    "preview": "vite preview --port 5001 --cors",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-pdf": "^9.1.0",
+    "pdfjs-dist": "^4.7.76",
+    "docx-preview": "^0.3.4",
+    "xlsx": "0.18.5",
+    "prism-react-renderer": "^2.4.1",
+    "prismjs": "^1.29.0"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "^1.0.9",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/prismjs": "^1.26.4",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vite-plugin-top-level-await": "^1.4.4"
+  }
+}

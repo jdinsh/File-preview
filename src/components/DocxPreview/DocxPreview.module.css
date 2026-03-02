@@ -1,0 +1,17 @@
+.wrapper {
+  padding: 1rem;
+  background: #fff;
+}
+
+.body {
+  max-width: 860px;
+  margin: 0 auto;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: #000;
+}
+
+.docxContent {
+  /* Applied via docx-preview className option */
+}
